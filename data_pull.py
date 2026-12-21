@@ -33,6 +33,23 @@ def fetch_stock_summary(ticker_symbol: str, output_dir: str = "samples"):
         "Annualized Volatility": f"{ann_volatility * 100:.2f}%",
         "Debt to Equity": f"{info.get('debtToEquity') / 100:.2f}x" if info.get("debtToEquity") else "N/A",
         "Free Cash Flow": f"${info.get('freeCashflow') / 1e9:,.2f}B" if info.get("freeCashflow") else "N/A",
+        "Daily volatility": f"{hist['Daily_Return'].std() * 100:.2f}%" if hist['Daily_Return'].std() else "N/A"
+    }
+
+    # Formula or definition shown under each metric in the summary
+    formulas = {
+        "Sector": "Definition: Industry classification of the company's primary business, as reported by Yahoo Finance",
+        "Current Price": "Definition: Latest market price of one share, as reported by Yahoo Finance",
+        "Market Cap": "Current Share Price × Shares Outstanding",
+        "Trailing P/E": "Current Share Price ÷ Trailing 12-Month Diluted EPS",
+        "Forward P/E": "Current Share Price ÷ Expected EPS for the Next 12 Months",
+        "EV / EBITDA": "Enterprise Value ÷ EBITDA, where Enterprise Value = Market Cap + Total Debt + Preferred Stock + Minority Interest − Cash and Cash Equivalents",
+        "Profit Margin": "Net Income ÷ Total Revenue",
+        "1Y Total Return": "(Latest Closing Price ÷ Closing Price at the Start of the 1-Year Period) − 1",
+        "Annualized Volatility": "Standard Deviation of Daily Returns × √252, where Daily Return = (Today's Close ÷ Previous Day's Close) − 1",
+        "Debt to Equity": "Total Debt ÷ Shareholders' Equity (Yahoo Finance reports this as a percentage, so the displayed multiple = Yahoo debtToEquity ÷ 100)",
+        "Free Cash Flow": "Cash Flow from Operations − Capital Expenditures",
+        "Daily volatility": "Standard Deviation of Daily Returns, where Daily Return = (Today's Close ÷ Previous Day's Close) − 1",
     }
 
     # Save clean Markdown summary
@@ -41,7 +58,15 @@ def fetch_stock_summary(ticker_symbol: str, output_dir: str = "samples"):
     md_lines.append("| :--- | :--- |")
     for k, v in metrics.items():
         if k != "Company":
-            md_lines.append(f"| {k} | {v} |")
+            formula = formulas.get(k)
+            if formula and formula.startswith("Definition: "):
+                note = formula
+            elif formula:
+                note = f"Formula: {formula}"
+            else:
+                note = None
+            label = f"{k}<br>*{note}*" if note else k
+            md_lines.append(f"| {label} | {v} |")
 
     md_path = os.path.join(output_dir, f"{ticker_symbol.upper()}_summary.md")
     with open(md_path, "w", encoding="utf-8") as f:
