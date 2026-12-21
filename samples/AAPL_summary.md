@@ -3,11 +3,13 @@
 | Metric | Value |
 | :--- | :--- |
 | Sector | Technology |
-| Current Price | $341.89 |
-| Market Cap | $4,968.41B |
-| Trailing P/E | 37.04x |
-| Forward P/E | 32.34x |
+| Current Price | $342.01 |
+| Market Cap | $4,970.15B |
+| Trailing P/E | 37.05x |
+| Forward P/E | 32.35x |
 | EV / EBITDA | 28.84x |
 | Profit Margin | 27.60% |
-| 1Y Total Return | 26.61% |
+| 1Y Total Return | 26.66% |
 | Annualized Volatility | 25.43% |
+| Debt to Equity | 0.84x |
+| Free Cash Flow | $105.66B |

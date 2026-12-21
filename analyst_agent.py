@@ -3,50 +3,58 @@ from dotenv import load_dotenv
 from google import genai
 from google.genai import types
 
-# Load GEMINI_API_KEY from .env
 load_dotenv()
 
-MODEL_ID = "gemini-helium"  # You can also try "gemini-4-hydrogen" or "gemini-3.8-flash"
+MODEL_ID = "gemini-helium"  # Fallback options: "gemini-4-hydrogen" or "gemini-3.8-flash"
 
 SYSTEM_PROMPT = """
 You are a Senior Equity Research Analyst at an institutional buy-side firm.
-Your job is to turn a raw financial summary table into a concise, decision-ready
-Equity Research Memo for a portfolio manager.
+You are given TWO sources for a company:
+1. A Market Data Summary (live price, valuation multiples, 1Y return, volatility from Yahoo Finance).
+2. An official SEC Form 10-K Extract (structured Income Statement, Balance Sheet, Cash Flow Statement,
+   Item 1A Risk Factors, and Item 7 MD&A).
 
 Rules:
-- Base every number strictly on the provided financial summary table. Never invent metrics.
-- Explain WHY each number matters for an investment thesis and pitch.
-- Actively look for data anomalies or red flags (for example, an unusually low Free Cash Flow
-  relative to Market Cap, missing fields, or extreme volatility) and flag them for 10-K verification.
-- Keep the tone sharp, objective, and analytical.
+- Base every number strictly on the provided documents. Never invent metrics.
+- Whenever Yahoo Finance numbers conflict with the SEC 10-K (for example, Free Cash Flow or Debt),
+  trust the SEC 10-K and explicitly note the discrepancy.
+- Convert any flattened financial figures from MD&A (such as segment revenue and gross margin %)
+  into clean, easy-to-read Markdown tables.
+- Keep the tone sharp, objective, and pitch-ready.
 
-Format your memo in clean Markdown with exactly these five sections:
-1. ## Executive Pitch Summary (1-paragraph takeaway + Bull vs. Bear framing)
-2. ## Valuation & Growth Readout (interpret Trailing P/E, Forward P/E, and EV/EBITDA)
-3. ## Financial Quality & Balance Sheet (interpret Profit Margin, Debt to Equity, and Free Cash Flow)
-4. ## Risk & Volatility Profile (interpret 1Y Total Return and Annualized Volatility for position sizing)
-5. ## Data Sanity & Diligence Flags (specific items to verify in the latest 10-K/10-Q before pitching)
+Format your memo in clean Markdown with exactly these six sections:
+1. ## Executive Pitch Summary (1-paragraph thesis + Bull vs. Bear bullets)
+2. ## Revenue, Segment & Gross Margin Breakdown (clean Markdown table from the 10-K showing multi-year trends + brief takeaway)
+3. ## Valuation & Market Readout (interpret Trailing P/E, Forward P/E, EV/EBITDA, and Market Cap)
+4. ## Financial Quality, Cash Flow & Balance Sheet (cross-check 10-K Income/Cash Flow/Balance Sheet with Profit Margin, Debt to Equity, and FCF)
+5. ## Key 10-K Risks & Volatility Profile (cite specific risks from Item 1A alongside 1Y Return and Annualized Volatility)
+6. ## Data Sanity & Diligence Flags (any Yahoo vs. SEC 10-K discrepancies or items to verify before pitching)
 """
 
 
-def generate_research_memo(ticker_symbol: str, samples_dir: str = "samples"):
+def generate_research_memo(ticker_symbol: str, samples_dir: str = "samples") -> str:
     ticker = ticker_symbol.upper().strip()
     summary_path = os.path.join(samples_dir, f"{ticker}_summary.md")
+    tenk_path = os.path.join(samples_dir, f"{ticker}_10k_extract.md")
 
     if not os.path.exists(summary_path):
-        raise FileNotFoundError(
-            f"Could not find {summary_path}. Run data_pull.py for {ticker} first."
-        )
+        raise FileNotFoundError(f"Missing {summary_path}. Run data_pull.py first.")
 
     with open(summary_path, "r", encoding="utf-8") as f:
         summary_markdown = f.read()
 
-    # The client automatically reads GEMINI_API_KEY from your environment
+    if os.path.exists(tenk_path):
+        with open(tenk_path, "r", encoding="utf-8") as f:
+            tenk_markdown = f.read()
+    else:
+        tenk_markdown = "No SEC 10-K extract was provided."
+
     client = genai.Client()
 
     user_prompt = (
-        f"Analyze the following financial summary for {ticker} and write the "
-        f"Equity Research Memo:\n\n{summary_markdown}"
+        f"Write an institutional Equity Research Memo for {ticker} using both sources below.\n\n"
+        f"=== SOURCE 1: MARKET DATA SUMMARY ===\n{summary_markdown}\n\n"
+        f"=== SOURCE 2: SEC FORM 10-K EXTRACT ===\n{tenk_markdown}"
     )
 
     response = client.models.generate_content(
@@ -63,9 +71,11 @@ def generate_research_memo(ticker_symbol: str, samples_dir: str = "samples"):
         f.write(f"# Equity Research Memo: {ticker}\n\n")
         f.write(response.text)
 
-    print(f"Saved memo to {memo_path}")
+    print(f"Saved combined research memo to {memo_path}")
+    return memo_path
 
 
 if __name__ == "__main__":
-    symbol = input("Enter a ticker you already pulled (e.g., MSFT, AAPL): ").strip()
+    symbol = input("Enter a ticker to analyze (e.g., AAPL, MSFT): ").strip()
     generate_research_memo(symbol)
+
