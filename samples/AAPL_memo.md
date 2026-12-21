@@ -1,156 +1,156 @@
 # Equity Research Memo: AAPL
 
 # Institutional Equity Research Memo: Apple Inc. (AAPL)
-**Sector:** Technology | **Current Price:** $342.01 | **Market Cap:** $4,970.15B | **10-K Filing Date:** November 3, 2026 (FY2026 Ended Sep 26, 2026)
+
+**Sector:** Technology | **Current Price:** $342.01 | **Market Cap:** $4,970.15B | **10-K Filing Date:** November 3, 2026 (FY2026 ended Sep 26, 2026)
 
 ---
 
 ## Executive Pitch Summary
 
-Apple delivered a breakout FY2026, accelerating top-line growth to 15.1% YoY ($478.83B) while expanding total gross margin by 190 bps to 48.8% and generating $136.06B in SEC-reported Free Cash Flow (+37.8% YoY). The re-acceleration was propelled by a strong iPhone Pro cycle (+21% YoY), a sharp Greater China rebound (+28% YoY), and durable Services compounding (+13% YoY at a 76.2% gross margin), supporting 20.4% diluted EPS growth ($8.98) even as R&D surged 32% YoY on AI infrastructure investments. At $342.01, however, the stock prices in substantial execution—trading at 38.1x FY2026 10-K diluted EPS (37.05x per Yahoo Finance), 32.35x forward earnings, and 28.84x EV/EBITDA—leaving limited margin of safety as memory/storage cost inflation intensifies, tariff policy remains fluid, and key non-GAAP/cash-flow metrics from market data feeds lag the newly filed 10-K.
+Apple delivered a decisive top- and bottom-line reacceleration in FY2026, with net sales rising 15% YoY to $478.8B, diluted EPS climbing 20.4% to $8.98, and free cash flow surging 37.8% to $136.1B per the FY2026 Form 10-K. Growth was anchored by a sharp iPhone Pro-driven rebound (+21% YoY), a 28% recovery in Greater China, durable Services expansion (+13% YoY at a 76.2% gross margin), and 190 bps of consolidated gross margin expansion to 48.8%—though part of the Products margin lift benefited from non-recurring IEEPA tariff refunds recognized as a reduction in cost of sales. At $342.01 (38.1x 10-K trailing diluted EPS; 32.4x forward P/E; 28.8x Yahoo EV/EBITDA), the market is pricing Apple for sustained mid-to-high teens earnings compounding and limited margin give-back; while its fortress net-cash balance sheet (+$56.8B net cash including non-current marketable securities) and elite cash conversion justify a quality premium, investors must underwrite intensifying memory/storage cost inflation, Section 301/232 tariff risk, and a 32% surge in AI-driven R&D spend against a 2.7% 10-K FCF yield.
 
-* **Bull Case**
-  * **High-Margin Core Re-Acceleration:** FY2026 net sales jumped +$62.67B YoY (+15% per 10-K), led by iPhone (+21% to $254.10B) and Greater China (+28% to $82.38B), proving strong premium hardware elasticity alongside the launch of iPhone 18 Pro/Pro Max, iPhone Duo, MacBook Neo, and Siri AI.
-  * **Services Structural Expansion:** Services reached $123.30B (25.8% of revenue) with gross margin expanding 80 bps YoY to 76.2% (+230 bps over two years), driving $93.94B in Services gross profit (40.2% of total gross profit).
-  * **Exceptional Cash Conversion & De-Leveraging:** FY2026 SEC 10-K Free Cash Flow hit $136.06B (102.9% of net income; 28.4% FCF margin), enabling $102.11B in dividends and buybacks plus $18.31B in net debt repayments, lifting shareholders' equity 52.0% to $112.09B.
-* **Bear Case**
-  * **Demanding Multiple on Peak-ish Margin Tailwinds:** Products gross margin (39.3%, +250 bps YoY) benefited from non-recurring IEEPA tariff refunds recognized as a reduction in cost of sales; management explicitly warns gross margins face "volatility and downward pressure" ahead.
-  * **Rising Component & AI Investment Intensity:** Supply constraints and rising prices in advanced semiconductors, memory, and storage are expected to intensify, while R&D jumped 32% YoY to $45.77B (10% of sales, up from 8% in FY2025) due to AI infrastructure and headcount.
-  * **Concentration & Policy Overhang:** Hardware remains 74.2% of revenue (iPhone alone is 53.1%; iPad and Wearables were flat in FY2026), while China mainland/Asia-Pacific supply chain exposure leaves earnings vulnerable to Section 301 tariffs, pending Section 232 semiconductor measures, and retaliatory trade actions.
+**Bull Case**
+* **Reaccelerating Product Cycle + China Inflection:** iPhone revenue jumped 21% YoY to $254.1B on higher Pro model demand following launches including iPhone Duo and iPhone 18 Pro/Pro Max, while Greater China reversed FY2025's 4% decline to surge 28% YoY.
+* **High-Margin Services Compounding:** Services reached $123.3B (25.8% of total sales, +13% YoY) with gross margin expanding 80 bps to 76.2%, generating $93.9B in gross profit (40.2% of consolidated gross margin dollars).
+* **Elite Cash Generation & Balance Sheet De-risking:** Operating cash flow rose 30.2% to $145.1B and 10-K FCF hit $136.1B (28.4% FCF margin; 102.9% of net income). Apple returned $102.1B via buybacks ($86.4B) and dividends ($15.7B) while retiring $18.3B of net debt, swinging retained earnings from a $(14.3)B deficit to +$13.7B.
+* **AI Infrastructure Operating Leverage Option:** Siri AI and OS 27 shipped in Q3 FY2026 alongside a 32% R&D step-up ($45.8B) without a commensurate PP&E CapEx spike (CapEx fell 28.9% YoY to $9.0B), keeping capital intensity extraordinarily low.
+
+**Bear Case**
+* **Non-Recurring Margin Tailwind Masking Input Pressure:** FY2026 Products gross margin (+250 bps to 39.3%) benefited from CBP tariff refunds following the February 2026 Supreme Court IEEPA ruling. Management explicitly warns gross margins face "volatility and downward pressure" as supply constraints and rising costs in advanced semiconductors, memory, and storage intensify.
+* **Persistent Trade & Geopolitical Exposure:** 58.6% of FY2026 net sales came from outside the U.S., and manufacturing remains heavily concentrated in China mainland, India, Japan, South Korea, Taiwan, and Vietnam. New Section 301 tariffs and unresolved Section 232 semiconductor review risk keep supply-chain costs elevated.
+* **Demanding Valuation Leaves Thin Margin for Error:** At 38.1x 10-K trailing EPS (32.4x forward P/E) and a 2.74% 10-K FCF yield, consensus embeds ~17.7% forward EPS growth (implied $10.57 FY2027E EPS) with minimal tolerance for iPhone cycle digestion or gross margin compression.
+* **Flat Peripheral Categories & Rising Working Capital:** iPad (0% YoY) and Wearables, Home and Accessories (0% YoY) stalled in FY2026, while balance-sheet inventories jumped 154.3% YoY (+$8.8B to $14.5B) and other asset outflows hit $(21.1)B on the cash flow statement.
 
 ---
 
 ## Revenue, Segment & Gross Margin Breakdown
 
-### Reportable Geographic Segments (*$ in millions, SEC 10-K Item 7*)
+*All figures below are sourced directly from Item 7 MD&A and the Consolidated Statement of Income in Apple's FY2026 Form 10-K (dollars in millions; percentages reflect 10-K reported rounded YoY changes and computed FY2026 mix).*
 
-| Segment | FY2024 | FY2025 | YoY % | FY2026 | YoY % | FY2026 Share |
+### Net Sales by Geographic Segment
+
+| Segment ($M) | FY2026 | YoY % | FY2025 | YoY % | FY2024 | FY2026 Mix |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Americas | $167,045 | $178,353 | +7% | $198,083 | +11% | 41.4% |
-| Europe | $101,328 | $111,032 | +10% | $127,604 | +15% | 26.6% |
-| Greater China | $66,952 | $64,377 | (4)% | $82,378 | +28% | 17.2% |
-| Japan | $25,052 | $28,703 | +15% | $30,908 | +8% | 6.5% |
-| Rest of Asia Pacific | $30,658 | $33,696 | +10% | $39,861 | +18% | 8.3% |
-| **Total Net Sales** | **$391,035** | **$416,161** | **+6%** | **$478,834** | **+15%** | **100.0%** |
+| Americas | $198,083 | 11% | $178,353 | 7% | $167,045 | 41.4% |
+| Europe | $127,604 | 15% | $111,032 | 10% | $101,328 | 26.6% |
+| Greater China | $82,378 | 28% | $64,377 | (4)% | $66,952 | 17.2% |
+| Rest of Asia Pacific | $39,861 | 18% | $33,696 | 10% | $30,658 | 8.3% |
+| Japan | $30,908 | 8% | $28,703 | 15% | $25,052 | 6.5% |
+| **Total Net Sales** | **$478,834** | **15%** | **$416,161** | **6%** | **$391,035** | **100.0%** |
 
-### Product & Services Categories (*$ in millions, SEC 10-K Item 7*)
+*FX note:* FY2026 revenue benefited from stronger foreign currencies in Europe and a stronger renminbi in Greater China, partially offset by yen weakness in Japan.
 
-| Category | FY2024 | FY2025 | YoY % | FY2026 | YoY % | FY2026 Share |
+### Net Sales by Product & Service Category
+
+| Category ($M) | FY2026 | YoY % | FY2025 | YoY % | FY2024 | FY2026 Mix |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| iPhone | $201,183 | $209,586 | +4% | $254,098 | +21% | 53.1% |
-| Mac | $29,984 | $33,708 | +12% | $37,929 | +13% | 7.9% |
-| iPad | $26,694 | $28,023 | +5% | $27,929 | —% | 5.8% |
-| Wearables, Home & Accessories | $37,005 | $35,686 | (4)% | $35,577 | —% | 7.4% |
-| *Total Products* | *$294,866* | *$307,003* | *+4.1%* | *$355,533* | *+15.8%* | *74.2%* |
-| Services | $96,169 | $109,158 | +14% | $123,301 | +13% | 25.8% |
-| **Total Net Sales** | **$391,035** | **$416,161** | **+6%** | **$478,834** | **+15%** | **100.0%** |
+| iPhone | $254,098 | 21% | $209,586 | 4% | $201,183 | 53.1% |
+| Mac | $37,929 | 13% | $33,708 | 12% | $29,984 | 7.9% |
+| iPad | $27,929 | —% | $28,023 | 5% | $26,694 | 5.8% |
+| Wearables, Home & Accessories | $35,577 | —% | $35,686 | (4)% | $37,005 | 7.4% |
+| **Total Products** | **$355,533** | **16%** | **$307,003** | **4%** | **$294,866** | **74.2%** |
+| **Services** | **$123,301** | **13%** | **$109,158** | **14%** | **$96,169** | **25.8%** |
+| **Total Net Sales** | **$478,834** | **15%** | **$416,161** | **6%** | **$391,035** | **100.0%** |
 
-*(Note: Total Products YoY % is calculated from Consolidated Income Statement subtotals; all other YoY % figures match the 10-K MD&A table rounding.)*
+*(Total Products YoY % derived from Income Statement subtotals: +15.8% in FY2026, +4.1% in FY2025.)*
 
-### Gross Margin & Operating Expense Trend (*$ in millions, SEC 10-K Item 7 & Income Statement*)
+### Gross Margin & Operating Expense Trend
 
-| Metric | FY2024 | FY2025 | FY2026 | 2Y Change |
+| Metric ($M, except %) | FY2026 | FY2025 | FY2024 | FY26 vs. FY25 |
 | :--- | ---: | ---: | ---: | ---: |
-| Products Gross Margin ($) | $109,633 | $112,887 | $139,659 | +$30,026 (+27.4%) |
-| **Products Gross Margin (%)** | **37.2%** | **36.8%** | **39.3%** | **+210 bps** |
-| Services Gross Margin ($) | $71,050 | $82,314 | $93,943 | +$22,893 (+32.2%) |
-| **Services Gross Margin (%)** | **73.9%** | **75.4%** | **76.2%** | **+230 bps** |
-| Total Gross Margin ($) | $180,683 | $195,201 | $233,602 | +$52,919 (+29.3%) |
-| **Total Gross Margin (%)** | **46.2%** | **46.9%** | **48.8%** | **+260 bps** |
-| Research & Development ($ / % of Sales) | $31,370 (8%) | $34,550 (8%) | $45,765 (10%) | +$14,395 (+45.9%) |
-| SG&A ($ / % of Sales) | $26,097 (7%) | $27,601 (7%) | $29,774 (6%) | +$3,677 (+14.1%) |
-| **Operating Income ($ / % Margin)** | **$123,216 (31.5%)** | **$133,050 (32.0%)** | **$158,063 (33.0%)** | **+$34,847 (+150 bps)** |
+| Products Gross Margin ($) | $139,659 | $112,887 | $109,633 | +23.7% |
+| **Products Gross Margin (%)** | **39.3%** | **36.8%** | **37.2%** | **+250 bps** |
+| Services Gross Margin ($) | $93,943 | $82,314 | $71,050 | +14.1% |
+| **Services Gross Margin (%)** | **76.2%** | **75.4%** | **73.9%** | **+80 bps** |
+| **Total Gross Margin ($)** | **$233,602** | **$195,201** | **$180,683** | **+19.7%** |
+| **Total Gross Margin (%)** | **48.8%** | **46.9%** | **46.2%** | **+190 bps** |
+| Research & Development ($) | $45,765 (10% of sales) | $34,550 (8%) | $31,370 (8%) | +32% |
+| Selling, General & Admin ($) | $29,774 (6% of sales) | $27,601 (7%) | $26,097 (7%) | +8% |
+| **Total Operating Expenses ($)** | **$75,539 (16% of sales)** | **$62,151 (15%)** | **$57,467 (15%)** | **+22%** |
+| **Operating Income ($ / Margin %)** | **$158,063 (33.0%)** | **$133,050 (32.0%)** | **$123,216 (31.5%)** | **+18.8% (+104 bps)** |
 
-**Takeaway:** Growth broadened across every geographic region in FY2026, anchored by a sharp Greater China reversal (+28% YoY, aided by renminbi strength alongside iPhone and Mac demand) and favorable FX in Europe (partially offset by yen weakness in Japan). However, category growth remains highly concentrated: iPhone (led by Pro models), Mac (laptops), and Services (advertising and cloud) drove virtually all incremental revenue, while iPad and Wearables stalled. Margins hit a three-year high at 48.8%, though Products gross margin (39.3%) was aided by tariff refunds following the February 2026 Supreme Court IEEPA ruling, partially offset by higher component/memory costs. Operating leverage (+150 bps operating margin expansion over two years) persists despite R&D rising to 10% of sales (+32% YoY).
+**Key Takeaway:** FY2026 growth was decidedly broad-based geographically—led by a sharp Greater China rebound (+28%) and double-digit expansion across Americas, Europe, and Rest of Asia Pacific—yet heavily concentrated at the product level in **iPhone** (+21%, Pro models) and **Services** (+13%, advertising and cloud), with Mac adding steady laptop-driven growth (+13%). Operating margin expanded 104 bps to 33.0% despite a 32% jump in R&D ($45.8B, AI infrastructure and headcount), as consolidated gross margin reached 48.8%. However, stripping out tariff refunds (unquantified in this excerpt) and normalizing for rising memory/storage costs is critical before extrapolating FY2026's 39.3% Products margin.
 
 ---
 
 ## Valuation & Market Readout
 
-| Metric | Yahoo Finance | 10-K Cross-Check / Implied Value | Interpretation |
+| Valuation Metric | Market Data (Yahoo) | SEC 10-K Cross-Check / Implied Value | Interpretation |
 | :--- | ---: | ---: | :--- |
-| Current Price | $342.01 | — | Reflects +26.66% 1Y total return |
-| Market Cap | $4,970.15B | $4,970.18B *(14.532B ending shares × $342.01)* | Mega-cap anchor near $5.0T |
-| Trailing P/E | 37.05x | **38.09x** *($342.01 ÷ $8.98 diluted EPS)* | Rich vs. historical growth; 1.04x gap vs. 10-K EPS |
-| Forward P/E | 32.35x | Implied Fwd EPS: **$10.57** | Implies **+17.7%** EPS growth over FY26 diluted EPS |
-| EV / EBITDA | 28.84x | **28.65x** *(incl. all mkt. sec.)* / **29.12x** *(current only)* | Premium multiple on $171.49B FY26 EBITDA |
+| **Current Price** | $342.01 | — | Reflects 1Y total return of +26.66%. |
+| **Market Cap** | $4,970.15B | $4,970.18B *(14,532.26M ending BS shares × $342.01)* | Essentially exact alignment (~$5T equity value). |
+| **Trailing P/E** | 37.05x | **38.09x** *(Diluted EPS $8.98)* / 37.96x *(Basic EPS $9.01)* | Yahoo implies ~$9.23 EPS (+2.8% above 10-K); see Section 6. On 10-K GAAP, AAPL trades at 38.1x (2.63% earnings yield). |
+| **Forward P/E** | 32.35x | Implied NTM EPS: **$10.57** *(+17.7% vs. FY26 $8.98)* | Market prices in 4.7–5.7 turns of multiple compression backed by high-teens EPS compounding. |
+| **EV / EBITDA** | 28.84x | **28.65x** *(net of all cash & ST/LT MS)* to **29.12x** *(net of cash & ST MS only)* | Derived using FY26 proxy EBITDA of $171.49B *(OpInc $158.06B + D&A $13.42B)*. Consistent with Yahoo. |
+| **FCF Yield** | 2.13% *(on $105.66B)* | **2.74%** *(on 10-K FCF $136.06B)* | Still tight relative to a mature megacap, though 61 bps more attractive on authoritative 10-K cash flows. |
 
-* **Trailing vs. Forward P/E:** Yahoo's 32.35x Forward P/E implies **$10.57** in forward EPS—requiring **+17.7%** growth over FY2026 10-K diluted EPS of $8.98 (or +14.5% over Yahoo's implied $9.23 trailing EPS). While Apple exceeded that pace in FY2026 (+20.4% diluted EPS growth on 15.1% sales growth, 190 bps gross margin expansion, and a 1.9% diluted share-count reduction), sustaining near-18% EPS growth becomes materially harder off a higher base without tariff-refund tailwinds and with rising memory costs and R&D spend.
-* **EV / EBITDA:** Using 10-K FY2026 EBITDA of **$171.49B** ($158,063M operating income + $13,423M D&A) and total debt of **$80.11B**:
-  * Deducting cash plus *all* current and non-current marketable securities ($136.94B) yields net cash of **$56.82B** and an EV of **$4,913.33B** (**28.65x** EV/EBITDA).
-  * Deducting cash and *current* marketable securities only ($56.72B) yields net debt of **$23.39B** and an EV of **$4,993.54B** (**29.12x** EV/EBITDA).
-  * Both brackets closely align with Yahoo's **28.84x** readout, which implies an EV of ~$4,945.66B.
-* **Market Cap & FCF Yield:** At **$4,970.15B**, Apple trades at a **2.74% FCF yield** on FY2026 SEC 10-K Free Cash Flow ($136.06B), versus a **2.13% FCF yield** implied by Yahoo's lower $105.66B FCF figure.
+**Market Readout:** Apple is priced as a premier quality compounder—not a cyclical hardware manufacturer. The market is paying ~29x trailing EBITDA and ~38x FY2026 GAAP EPS, implying expectations that FY2026's iPhone cycle momentum proves durable rather than peak-ish, Services keeps expanding toward 30% of revenue, and AI investments (Siri AI / OS 27) sustain pricing power and upgrade rates. Any slowdown toward mid-single-digit FY2027 revenue growth (resembling FY2025's 6% pace) or meaningful Products margin compression from memory inflation would pressure the 32.4x forward multiple.
 
 ---
 
 ## Financial Quality, Cash Flow & Balance Sheet
 
-### Profitability & Cash Conversion (*$ in millions, SEC 10-K*)
+### Profitability & Cash Conversion Cross-Check
 
-| Metric | FY2024 | FY2025 | FY2026 | Yahoo Cross-Check |
-| :--- | ---: | ---: | ---: | :--- |
-| Net Income | $93,736 | $112,010 | $132,175 | — |
-| Net Profit Margin | 23.97% | 26.92% | **27.60%** | **27.60%** (Exact match) |
-| Effective Tax Rate | 24.1% | 15.6% | 17.0% | — |
-| Operating Cash Flow (OCF) | $118,254 | $111,482 | **$145,097** | — |
-| Capital Expenditures (PP&E) | $(9,447) | $(12,715) | **$(9,041)** | — |
-| **Free Cash Flow (OCF − CapEx)** | **$108,807** | **$98,767** | **$136,056** | **$105.66B (Discrepancy: −$30.40B)** |
-| FCF Conversion (FCF / Net Income) | 116.1% | 88.2% | **102.9%** | — |
-| Share-Based Compensation (SBC) | $11,688 | $12,863 | $13,789 | 10.1% of 10-K FCF |
+* **Net Profit Margin:** FY2026 10-K Net Income ($132,175M) ÷ Net Sales ($478,834M) = **27.60%**, matching Yahoo Finance exactly (up from 26.92% in FY2025 and 23.97% in FY2024). Note that Apple's effective tax rate ticked up to **17.0%** ($27,062M ÷ $159,237M) from **15.6%** in FY2025 (and well below 24.1% in FY2024).
+* **Earnings Quality & Free Cash Flow (10-K Governs):**
+  * **Operating Cash Flow:** $145,097M (+30.2% YoY vs. $111,482M in FY2025), backed by $132,175M net income, $13,423M D&A, and $13,789M share-based compensation (2.9% of sales).
+  * **Capital Expenditures (PP&E):** **$9,041M** (just 1.9% of net sales), down **28.9% YoY** from $12,715M in FY2025.
+  * **Free Cash Flow (OCF − CapEx):** **$136,056M ($136.06B)** in FY2026 (+37.8% YoY vs. $98.77B in FY2025 and $108.81B in FY2024), representing a **28.4% FCF margin** and **102.9% conversion of net income**. This materially exceeds Yahoo Finance's reported $105.66B (see Section 6).
+* **Capital Allocation:** In FY2026, Apple allocated **$86,390M** to common stock repurchases (moderating from $90,711M in FY2025 and $94,949M in FY2024), **$15,721M** to dividends and dividend equivalents, **$6,793M** to tax withholding on net share settlements, and **$18,307M** to net debt retirement ($12,396M term debt repayment + $5,911M net commercial paper reduction, with **$0** new term debt issued). Diluted share count fell 1.9% YoY (2.9% in FY2025).
 
-* **Earnings & Cash Flow Quality:** Net profit margin expanded to **27.60%** in FY2026 (matching Yahoo exactly), supported by gross margin expansion and operating leverage, despite a modestly higher effective tax rate (17.0% vs. 15.6% in FY2025). Operating cash flow surged 30.2% YoY to **$145.10B**, while CapEx fell 28.9% YoY to **$9.04B** (1.9% of revenue), lifting SEC-calculated Free Cash Flow to **$136.06B** (+37.8% YoY). Note that FCF was partially tempered by substantial working-capital outflows: inventories absorbed **$8.91B**, vendor non-trade receivables absorbed **$6.72B**, and other current/non-current assets absorbed **$21.12B** (offset by $12.17B in accounts payable and $13.70B in other liabilities inflows).
-* **Capital Allocation:** Apple returned **$102.11B** directly to shareholders in FY2026 via **$86.39B** in common stock repurchases and **$15.72B** in dividends (75.0% of 10-K FCF), plus $6.79B in taxes for net share settlement of equity awards. Unlike FY2025 ($4.48B term debt issued), Apple issued **$0** in term debt and executed **$18.31B** in net debt repayments ($12.40B term debt; $5.91B commercial paper).
+### Balance Sheet Liquidity & Leverage Profile
 
-### Balance Sheet Strength & Leverage (*$ in millions, SEC 10-K*)
-
-| Metric | Sep 27, 2025 | Sep 26, 2026 | YoY Change |
+| Balance Sheet Metric ($M, except ratios) | FY2026 (Sep 26, 2026) | FY2025 (Sep 27, 2025) | YoY Change |
 | :--- | ---: | ---: | ---: |
-| Cash & Equivalents | $35,934 | $36,305 | +1.0% |
-| Current Marketable Securities | $18,763 | $20,417 | +8.8% |
-| Non-Current Marketable Securities | $77,723 | $80,213 | +3.2% |
-| **Total Cash & Marketable Securities** | **$132,420** | **$136,935** | **+3.4%** |
-| Total Debt *(CP + Current & Non-Current Term Debt)* | $98,657 | **$80,111** | **−18.8%** |
-| **Net Cash** *(incl. Non-Current Mkt. Sec.)* | **$33,763** | **$56,824** | **+68.3%** |
-| Total Shareholders' Equity | $73,733 | **$112,093** | **+52.0%** |
-| Retained Earnings / (Accumulated Deficit) | $(14,264) | $13,700 | Swing to positive |
-| **Debt / Equity (SEC 10-K)** | **1.34x** | **0.71x** | **−0.62x (Yahoo: 0.84x)** |
-| Current Ratio | 0.89x | 1.02x | +0.13x |
+| Cash & cash equivalents | $36,305 | $35,934 | +1.0% |
+| Current marketable securities | $20,417 | $18,763 | +8.8% |
+| Non-current marketable securities | $80,213 | $77,723 | +3.2% |
+| **Total Cash & Marketable Securities** | **$136,935** | **$132,420** | **+3.4%** |
+| Total Debt *(CP + current & non-current term debt)* | **$80,111** | **$98,657** | **−18.8%** |
+| **Net Cash** *(Total Cash & MS − Total Debt)* | **+$56,824** | **+$33,763** | **+68.3%** |
+| Total Shareholders' Equity | **$112,093** | **$73,733** | **+52.0%** |
+| **Total Debt / Equity (10-K)** | **0.71x** | **1.34x** | **−0.63x** |
+| Current Ratio *(Current Assets ÷ Current Liabilities)* | **1.02x** | **0.89x** | **+0.13x** |
 
-Balance sheet quality improved markedly in FY2026: total debt declined by $18.55B to **$80.11B**, equity jumped 52.0% to **$112.09B** (flipping retained earnings back to positive territory), and the current ratio crossed above 1.0x. Consequently, true 10-K Debt-to-Equity fell to **0.71x**—lower than Yahoo's **0.84x**.
+*Notable Balance Sheet Shifts:* Inventories surged **154.3% YoY** (+$8,823M to $14,541M; $(8,905)M cash outflow), non-current intangible assets jumped **82.8% YoY** (+$9,185M to $20,278M), and other current/non-current assets generated a **$(21,117)M** operating cash outflow (vs. $(9,197)M in FY2025). Conversely, accounts payable climbed $12,392M to $82,252M, keeping working capital funded efficiently. Total Debt / Equity improved sharply from 1.34x to **0.71x** per the 10-K (vs. 0.84x on Yahoo; see Section 6), reflecting active deleveraging and retained earnings turning positive (+$13,700M vs. $(14,264)M deficit).
 
 ---
 
 ## Key 10-K Risks & Volatility Profile
 
-**Market Risk Profile (Yahoo Finance):** Apple has delivered a **26.66% 1Y Total Return** alongside **25.43% Annualized Volatility**—a roughly 1.05x return-to-volatility ratio over the past year, reflecting moderate single-stock beta risk typical of a mega-cap hardware/AI compounder navigating tariff headlines.
+**Market Risk Profile (Yahoo Finance)**
+* **1Y Total Return:** +26.66%
+* **Annualized Volatility:** 25.43% (Daily volatility: 1.60%)
 
-Specific risks disclosed in **Item 1A (Risk Factors)** and **Item 7 (MD&A)** that directly drive potential downside volatility include:
+For a ~$5.0T market-cap bellwether, **25.43% annualized volatility** (1.60% daily moves) reflects elevated headline and macro beta around tariffs, China demand, and AI execution—meaning even strong compounding comes with meaningful drawdown velocity around policy or supply-chain shocks.
 
-1. **Tariff, Export-Control & Retaliatory Trade Escalation:** Sales outside the U.S. represent a majority of net sales, and manufacturing is heavily concentrated in China mainland, India, Japan, South Korea, Taiwan, and Vietnam. Following new U.S. tariffs beginning in Q2 2025, the February 20, 2026 Supreme Court ruling invalidated certain IEEPA tariffs—prompting Apple to file for refunds—yet new **Section 301** tariffs have been imposed, and further actions under **Section 232** (following the January 14, 2026 semiconductor investigation initial results) or retaliatory measures remain uncertain. Apple also warns it may be unable to claim or collect future refunds if tariffs are revoked, and flags controls on AI and "super intelligence" technologies/data.
-2. **Supply Chain Concentration & Component Inflation:** Single or limited-source reliance on advanced semiconductors, memory, storage, and rare earths leaves Apple exposed to geopolitical shocks and pricing squeezes. MD&A explicitly flags active supply constraints and rising costs in advanced semiconductors, memory, and storage, warning that trends are **expected to intensify for memory and storage components** and that product price increases may not offset costs or could dampen demand.
-3. **Global Macroeconomic & FX Sensitivity:** Slow growth/recession, inflation, higher interest rates, tighter credit, and currency volatility threaten consumer spending, channel partner solvency (carriers, contract manufacturers, distributors), trade receivable collectibility, derivative counterparty risk, and debt-issuance capacity. FX was a tailwind in Europe and Greater China in FY2026, but a headwind in Japan.
-4. **Operational, Climate & Cyber Interruptions:** Manufacturing sites, retail stores, and data centers face exposure to earthquakes, extreme weather, power shortages, industrial accidents, labor disputes, public health events, and ransomware/cybersecurity attacks.
+**Specific Risks Highlighted in Item 1A & Item 7**
+1. **Tariffs, Trade Disputes & Retaliation (High Severity / Active):** Beginning Q2 2025, new U.S. tariffs targeted imports from China mainland, India, Japan, South Korea, Taiwan, Vietnam, and the EU, prompting reciprocal tariff threats. While the Supreme Court struck down certain IEEPA tariffs in February 2026 (triggering refund claims), new **Section 301** tariffs have been imposed and further **Section 232** semiconductor-sector tariffs remain possible after initial January 2026 findings. Additional measures could be announced with little notice, raise COGS, force costly supply-chain restructuring, or impair refund recovery.
+2. **Component Supply Constraints & Cost Inflation (Active Operational Drag):** Management flags *industry-wide supply-demand imbalances* for **advanced semiconductors, memory, and storage**, explicitly expecting cost and constraint trends to **intensify for memory and storage**. Price increases to offset input costs may fail to preserve margins and could dampen demand.
+3. **Geographic Supply-Chain Concentration & Geopolitics:** Sales outside the U.S. represent a majority of net sales (58.6% in FY2026), and most manufacturing occurs via outsourcing partners in China mainland, India, Japan, South Korea, Taiwan, and Vietnam. Escalating tensions, conflict, export controls on AI/super-intelligence technologies, or restrictions on rare earths and single-source advanced components pose acute disruption risk.
+4. **Macroeconomic Sensitivity & FX Volatility:** Adverse global conditions—recession, inflation, higher interest rates, tighter credit, or currency swings (e.g., yen weakness in FY2026)—can erode consumer spending, weaken channel partners/suppliers, elevate trade receivable credit risk, and depress fair values of Apple's $100.6B marketable securities portfolio.
+5. **Physical, Climate & Cyber Interruption:** Supplier, retail, and data-center facilities sit in regions exposed to earthquakes, extreme weather, power shortages, industrial accidents, labor disputes, and ransomware/cybersecurity attacks.
 
 ---
 
 ## Data Sanity & Diligence Flags
 
-### Yahoo Finance vs. SEC 10-K Discrepancies *(SEC 10-K Treated as Authoritative)*
+### Yahoo Finance vs. SEC FY2026 Form 10-K Discrepancies *(10-K Governs)*
 
-| Metric | Yahoo Finance | SEC 10-K (FY2026) | Delta | Assessment |
-| :--- | ---: | ---: | ---: | :--- |
-| **Free Cash Flow** | $105.66B | **$136.06B** | **−$30.40B (−22.3%)** | **Material.** Yahoo likely reflects stale pre-10-K TTM data or a non-standard/levered FCF adjustment. Pitch using 10-K FCF ($136.06B; 2.74% FCF yield). |
-| **Debt to Equity** | 0.84x | **0.71x** | **+0.13x (+18.3%)** | **Material.** 10-K Debt ($80.11B) ÷ Equity ($112.09B) = 0.71x. Yahoo likely includes operating lease liabilities or lags FY26 debt paydown/equity expansion. |
-| **Trailing P/E** | 37.05x | **38.09x** | **−1.04x** | **Moderate.** $342.01 ÷ $8.98 FY26 diluted EPS = 38.09x (Basic EPS $9.01 gives 37.96x). Yahoo implies ~$9.23 EPS—verify share count/EPS basis before pitching. |
-| **EV / EBITDA** | 28.84x | 28.65x – 29.12x | ±0.28x | **Minor.** Driven by whether non-current marketable securities ($80.21B) are netted from debt. |
-| **Profit Margin** | 27.60% | **27.60%** | 0.00% | **Aligned.** Exact match ($132,175M ÷ $478,834M). |
-| **Market Cap** | $4,970.15B | $4,970.18B | −$0.03B | **Aligned.** Consistent with 14.532B ending shares × $342.01. |
+| Metric | Yahoo Finance | SEC FY2026 10-K | Variance / Action |
+| :--- | ---: | ---: | :--- |
+| **Free Cash Flow** | $105.66B | **$136.06B** *($145,097M OCF − $9,041M CapEx)* | **−$30.40B (−22.3%) discrepancy.** Trust the 10-K. Yahoo's figure may reflect a stale TTM window prior to Q4 FY2026 inflows or a non-standard deduction (e.g., capitalized software/other investing items or SBC/lease adjustments). Verify Yahoo's exact FCF definition. |
+| **Debt to Equity** | 0.84x | **0.71x** *($80,111M debt ÷ $112,093M equity)* | **+0.13x higher on Yahoo.** Likely reflects inclusion of operating/finance lease liabilities in Yahoo's total debt numerator (~$14B incremental debt would bridge 0.71x to 0.84x). Trust the 10-K debt line items pending lease footnote review. |
+| **Trailing P/E** | 37.05x | **38.09x** *($342.01 ÷ $8.98 diluted EPS)* | **−1.04 turns discrepancy.** Yahoo implies ~$9.23 TTM EPS (+2.8% vs. FY2026 diluted EPS). Confirm whether Yahoo is using adjusted/non-GAAP EPS or a post-quarter rolling window. |
+| **Market Cap** | $4,970.15B | $4,970.18B *(14.532B ending shares × $342.01)* | Immaterial rounding variance (~$0.03B). |
+| **EV / EBITDA** | 28.84x | 28.65x – 29.12x *(depending on LT MS treatment)* | Aligned; minor netting convention difference. |
+| **Profit Margin** | 27.60% | **27.60%** *($132,175M ÷ $478,834M)* | Exact match. |
 
-### Additional Diligence Items to Verify Before Pitching
-
-* **Inventory Surge (+154.3% YoY):** Balance sheet inventories jumped from **$5,718M** (FY2025) to **$14,541M** (FY2026)—an **+$8,823M** build (cash flow outflow of $8,905M). Verify in the full 10-K footnotes whether this reflects strategic memory/component stockpiling ahead of intensifying shortages, elevated launch inventory for new Q4 products (iPhone Duo, iPhone 18 Pro/Pro Max), or softer sell-through.
-* **Intangible Assets & "Other Assets" Outflows:** Non-current intangible assets jumped **82.8% YoY** from $11,093M to **$20,278M**, and operating cash flows absorbed **$21,117M** in "other current and non-current assets" (vs. $9,197M in FY2025). Confirm whether these relate to AI-related IP licensing, acquisitions, or multi-year supplier prepayments.
-* **Tariff Refund Quantification:** Products gross margin expansion (+250 bps YoY to 39.3%) benefited from IEEPA tariff refunds recorded as a reduction of Products cost of sales, but the exact dollar impact is not disclosed in this excerpt. Strip out non-recurring refunds to isolate sustainable hardware gross margin before setting a target multiple.
-* **Operating Lease Liabilities & Full 10-K Footnotes:** Total debt above excludes any operating lease liabilities embedded in "Other current/non-current liabilities" (which rose $12.78B non-current to $54.33B). Confirm lease balances and debt maturity schedule in the footnotes.
-* **Truncated Narrative Excerpts:** Both Item 1A (cuts off mid-sentence on business interruptions) and Item 7 (cuts off at the start of the Provision for Income Taxes table) are partial excerpts. Review the complete 10-K for remaining risk factors (e.g., legal/regulatory/antitrust, App Store/Services, AI competition), effective tax rate drivers (17.0% vs. 15.6%), and full MD&A liquidity commentary prior to investment committee presentation.
+### Open Diligence Items to Verify Before IC Pitch
+1. **Quantify IEEPA Tariff Refunds in FY2026 Products GM:** Confirm from the full FY2026 10-K footnotes/earnings call the exact dollar impact of CBP tariff refunds credited to Products COGS so we can compute a clean, normalized Products gross margin run-rate (vs. reported 39.3%).
+2. **Investigate the +154% Inventory Jump & $(21.1)B Other Asset Outflow:** Inventories rose from $5.72B to $14.54B (+154.3%) and cash outflows for "other current and non-current assets" more than doubled to $(21.12)B. Verify whether this reflects strategic memory/component pre-buys, Q4 product launch staging (iPhone Duo / 18 Pro), or vendor prepayments.
+3. **Explain the +82.8% Jump in Non-Current Intangible Assets:** Intangibles rose from $11.09B to $20.28B (+$9.19B) while investing "Other" was only $(2.39)B—confirm whether this stems from AI/content/patent licensing obligations, acquisitions, or reclassifications in the footnotes.
+4. **R&D vs. PP&E CapEx Divergence:** R&D jumped 32% (+$11.2B) citing AI infrastructure costs, yet PP&E CapEx fell 28.9% to $9.04B. Check the lease and purchase-obligation footnotes to quantify off-balance-sheet AI cloud/compute commitments and lease liabilities (which also clarifies Yahoo's 0.84x D/E ratio).
+5. **Review Truncated 10-K Sections:** This extract cuts off mid-way through Item 1A (omitting regulatory/antitrust/App Store, IP, and AI competition risks) and at the start of Item 7's tax provision table. Pull the complete filing to verify FY2026 effective tax rate drivers (17.0% vs. 15.6% in FY2025 and 24.1% in FY2024) and confirm current antitrust/services-margin risks before final IC recommendation.
