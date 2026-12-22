@@ -27,7 +27,7 @@ The pipeline separates deterministic financial data retrieval from LLM reasoning
 
 ```bash
 # 1. Clone the repository and activate a virtual environment
-git clone [https://github.com/YOUR_USERNAME/Equity-research-agent.git](https://github.com/YOUR_USERNAME/Equity-research-agent.git)
+git clone [https://github.com/yaroslavsumtsov/Equity-research-agent.git](https://github.com/yaroslavsumtsov/Equity-research-agent.git)
 cd Equity-research-agent
 python3 -m venv .venv
 source .venv/bin/activate
