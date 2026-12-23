@@ -9,7 +9,7 @@ def fetch_stock_summary(ticker_symbol: str, output_dir: str = "samples"):
     os.makedirs(output_dir, exist_ok=True)
     ticker = yf.Ticker(ticker_symbol.upper())
     info = ticker.info
-    hist = ticker.history(period="1y")
+    hist = ticker.history(period="1y").dropna(subset=["Close"])
 
     if hist.empty:
         raise ValueError(f"No price data found for {ticker_symbol}")
